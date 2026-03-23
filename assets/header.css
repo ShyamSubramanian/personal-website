@@ -1,3 +1,8 @@
 .navbar a {
     color: #f0f8ff;
 }
+
+html {
+    scroll-padding-top: 70px;
+    scroll-behavior: smooth;
+}

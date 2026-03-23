@@ -46,7 +46,7 @@ def page(document, route) -> rx.Component:
                 h1_title(title=meta["title"]),
                 rx.el.h2(
                     str(meta["description"]),
-                    class_name="font-md text-balance text-slate-10",
+                    class_name="font-md text-balance text-slate-10 text-center w-full",
                 ),
                 rx.box(
                     rx.text(meta["author"]),
@@ -55,7 +55,7 @@ def page(document, route) -> rx.Component:
                         str(meta["date"]),
                         format="MMM DD, YYYY",
                     ),
-                    class_name="flex items-center gap-2 !font-normal font-small text-nowrap text-slate-9",
+                    class_name="flex justify-center items-center gap-2 !font-normal font-small text-nowrap text-slate-9 w-full",
                 ),
                 class_name="section-header",
             ),

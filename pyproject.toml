@@ -8,6 +8,7 @@ dependencies = [
     "flexdown>=0.2.5",
     "reflex>=0.8.19",
     "reflex-chakra==0.8.1",
+    "reflex-hosting-cli==0.1.62",
     "reflex-image-zoom>=0.0.2",
     "ruff-format>=0.4.1",
 ]

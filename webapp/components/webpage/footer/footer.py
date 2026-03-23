@@ -47,7 +47,11 @@ def footer_info(logo, title, copyright, *children, **props):
             ),
             rx.heading(
                 title,
-                size="7",
+                size=rx.breakpoints(
+                    initial="5",
+                    md="6",
+                    lg ="7",
+                ),
                 weight="bold",
             ),
             align_items="center",

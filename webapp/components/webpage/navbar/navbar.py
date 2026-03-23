@@ -22,10 +22,26 @@ def navbar_group(*children, **props):
 
 
 def navbar_header(logo, title):
-    return rx.fragment(
-        rx.image(src=logo, width="2.25em", height="auto", border_radius="25%"),
-        rx.heading(title, size="7", weight="bold"),
-        align_items="center",
+    return rx.link(
+        rx.hstack(
+            rx.image(src=logo, width="2.25em", height="auto", border_radius="25%"),
+            rx.heading(
+                title,
+                weight="bold",
+                size=rx.breakpoints(
+                    initial="5",
+                    md="6",
+                    lg="7",
+                ),
+                align_self="center",
+            ),
+            align_items="center",
+            spacing="3",
+        ),
+        href="/",
+        underline="none",
+        color="inherit",
+        class_name="cursor-pointer",
     )
 
 

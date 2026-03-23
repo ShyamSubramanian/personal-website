@@ -164,9 +164,13 @@ def profile_info():
         rx.vstack(
             rx.heading(
                 "Shyam Subramanian",
-                size="9",
                 weight="bold",
                 color=Theme.hero_title(),
+                size=rx.breakpoints(
+                    initial="7",
+                    md="8",
+                    lg="9",
+                ),
                 line_height="1.05",
                 letter_spacing="-0.03em",
             ),
@@ -215,7 +219,7 @@ def profile_info():
                     font_weight="600",
                     class_name="transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md",
                 ),
-                href="/work",
+                href="/#selected-work",
                 underline="none",
             ),
             rx.link(
@@ -395,7 +399,7 @@ def section_header(title):
     )
 
 
-def section(title, content, width="1150px"):
+def section(title, content, width="1150px", section_id=None):
     def section_header(title):
         return rx.flex(
             rx.hstack(
@@ -422,6 +426,7 @@ def section(title, content, width="1150px"):
         align_self="center",
         padding_x="2em",
         padding_y="2em",
+        id=section_id,
     )
 
 
@@ -627,7 +632,9 @@ def experience():
                                     border_left=f"3px solid {get_highlight_color()}",
                                     padding_left="10px",
                                 ),
-                                rx.icon("link", size=12),
+                                rx.box(
+                                    rx.icon("link", size=12),
+                                ),
                                 align_items="center",
                                 spacing="1",
                             ),
@@ -1122,7 +1129,7 @@ def experience():
         rx.mobile_and_tablet(
             render_experience_tabs(
                 "horizontal",
-                "flex-row overflow-x-auto whitespace-nowrap",
+                "flex-row overflow-x-auto whitespace-nowrap max-w-[calc(100vw-75px)]",
                 "flex flex-col gap-4",
             )
         ),
@@ -1163,7 +1170,7 @@ def patents_publications():
             rx.flex(
                 rx.link(
                     rx.flex(
-                        rx.icon("link", size=16, flex_shrink="0", margin_top="2px"),
+                        rx.icon("link_2", size=16, flex_shrink="0", margin_top="2px"),
                         rx.heading(
                             entry_title,
                             size="4",
@@ -1407,7 +1414,7 @@ def selected_work():
         width="100%",
     )
 
-    return section(title, content)
+    return section(title, content, section_id="selected-work")
 
 
 def selected_work_blog_style(max_items=3):
@@ -1430,7 +1437,7 @@ def selected_work_blog_style(max_items=3):
                         alt="Image preview for selected work: " + str(work_title),
                         class_name="group-hover:scale-105 w-full h-full transition-transform duration-150 ease-out object-center object-cover",
                     ),
-                    class_name="relative flex-shrink-0 w-full md:w-[140px] md:min-w-[140px] h-[250px] md:h-[92px] overflow-hidden self-start rounded-md md:mt-3 md:ml-3",
+                    class_name="relative flex-shrink-0 w-full md:w-[140px] md:min-w-[140px] h-[215px] md:h-[92px] overflow-hidden self-start rounded-md md:mt-3 md:ml-3",
                 ),
                 rx.vstack(
                     rx.hstack(
@@ -1489,7 +1496,7 @@ def selected_work_blog_style(max_items=3):
             href=work_link,
             is_external=False,
             underline="none",
-            class_name="no-underline",
+            class_name="no-underline min-w-[340px] self-center",
         )
 
     work_cards = []
@@ -1528,7 +1535,7 @@ def selected_work_blog_style(max_items=3):
         spacing="4",
     )
 
-    return section(title, content)
+    return section(title, content, section_id="selected-work")
 
 
 def blogs():
