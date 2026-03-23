@@ -1,0 +1,49 @@
+.rt-BaseTabListTrigger:where([data-state='active'], [data-active])::before {
+    height: 0px;
+}
+
+.rt-BaseTabList:where([data-orientation='vertical']) .rt-BaseTabListTrigger {
+    justify-content: left;
+    border-inline-start: 2px solid;
+    border-color: grey;
+    height: 50px;
+}
+
+.rt-BaseTabList:where([data-orientation='horizontal']) .rt-BaseTabListTrigger {
+    justify-content: left;
+    border-bottom: 2px solid;
+    border-color: grey;
+    height: 50px;
+}
+
+.rt-BaseTabList {
+    box-shadow: none !important;
+}
+
+.rt-BaseTabList:where([data-orientation='vertical']) .rt-BaseTabListTriggerInner {
+    width: 100%;
+    justify-content: left;
+}
+
+.rt-BaseTabList:where([data-orientation='vertical']) .rt-BaseTabListTrigger:where([data-state='active'], [data-active]) .rt-BaseTabListTriggerInner {
+    font-weight: 600;
+}
+
+.AccordionHeader .AccordionTrigger {
+    padding: 0;
+    justify-content: start;
+}
+
+.AccordionHeader .AccordionTrigger:hover {
+    background: none;
+}
+
+.AccordionHeader .AccordionChevron {
+    width: 24px;
+    height: 20px;
+}
+
+.AccordionItem .AccordionContent {
+    padding-inline-start: 0;
+    padding-inline-end: 0;
+}

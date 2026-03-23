@@ -1,0 +1,20 @@
+[project]
+name = "personal-website"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "flexdown>=0.2.5",
+    "reflex>=0.8.19",
+    "reflex-chakra==0.8.1",
+    "reflex-image-zoom>=0.0.2",
+    "ruff-format>=0.4.1",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.1.0",
+    "pytest>=9.0.0",
+    "ruff>=0.14.4",
+]
