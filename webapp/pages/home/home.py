@@ -539,7 +539,7 @@ def education():
             "Master's in Data Science",
             "Worcester Polytechnic Institute (WPI)",
             "2018 - 2020",
-            "rajalakshmi.org",
+            "wpi.edu",
             "https://www.wpi.edu/academics/study/data-science-ms",
         ),
         degree(
